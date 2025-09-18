@@ -1,0 +1,20 @@
+# Terraform
+**/.terraform/*
+.terraform/            # repo 루트에 있을 수도 있으니
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# keep lock file (recommended)
+!.terraform.lock.hcl
+
+# secrets / locals
+*.tfvars
+*.tfvars.json
+
+# OS / editor junk (옵션)
+.DS_Store
